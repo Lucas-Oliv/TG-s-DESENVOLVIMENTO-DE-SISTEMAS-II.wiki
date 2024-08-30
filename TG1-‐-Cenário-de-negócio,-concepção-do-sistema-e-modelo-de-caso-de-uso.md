@@ -75,3 +75,31 @@ As notificações e alertas devem ser entregues de forma rápida e confiável.
 ### Segurança: 
 Implementação de criptografia e controle de acesso robustos para proteger os dados monitorados.
 
+| Caso de Uso         | Monitorar Transações em Tempo Real                |
+|---------------------|---------------------------------------------------|
+| Descrição           | Este caso de uso permite que os traders de criptomoedas monitorem suas transações em tempo real e recebam notificações sobre atividades relevantes para suas operações de investimento. Isso é crucial para permitir uma resposta rápida a oportunidades de negociação ou atividades suspeitas.  |
+| Ator Principal      | Trader de Criptomoedas                            |
+|                     | |
+| Pré-condições    | 1. O trader está autenticado no sistema e tem as permissões necessárias para acessar a funcionalidade de monitoramento em tempo real.|
+|                     | |
+|  Fluxo Principal    | 1.1 O trader loga no sistema utilizando suas credenciais. |
+|                     | 1.2 O sistema verifica a identidade e as permissões do trader. |
+|                     | 1.3 O trader acessa o painel de controle do sistema. |
+|                     | 1.5 O sistema exibe as transações mais recentes do trader em tempo real, incluindo detalhes como criptomoeda envolvida, quantidade, remetente/destinatário e timestamp. |
+|                     | 1.6 O trader configura alertas e notificações para transações específicas ou atividades suspeitas, como transações acima de um determinado valor ou transações para endereços não autorizados. |
+|                     | 1.7 O sistema monitora continuamente as transações e atividades, verificando se correspondem aos critérios definidos pelo trader. |
+|                     | 1.8 Se uma transação que corresponde aos critérios definidos é identificada, o sistema envia uma notificação ou alerta imediato para o trader. |
+|                     | 1.9 O trader recebe a notificação ou alerta e pode revisar os detalhes da transação suspeita diretamente no sistema. |
+|                     | 1.10 O trader toma ação apropriada com base na transação identificada, como cancelar a transação, investigar mais a fundo ou reportar a atividade para as autoridades competentes. |
+|                     | |
+|---------------------|---------------------------------------------------|
+| Fluxo Alternativos  |                                                   |
+| 3a. Registro e Notificação de Incidentes | Se o sistema encontrar problemas técnicos durante o monitoramento em tempo real, ele registra o incidente em um log de erros para fins de rastreamento e auditoria. Após o registro, os administradores do sistema são automaticamente notificados sobre o incidente. |
+| 3b. Investigação e Implementação de Solução Temporária | Após serem notificados sobre o incidente, os administradores iniciam uma investigação detalhada para identificar a causa raiz. Se possível, uma solução temporária é implementada para restaurar a funcionalidade normal do sistema enquanto a causa raiz é identificada e corrigida. |
+| 3c. Análise Pós-Incidente e Prevenção de Problemas Futuros  | Após resolver o problema técnico, os administradores realizam uma análise pós-incidente para identificar maneiras de prevenir problemas semelhantes no futuro. Isso pode incluir revisão de processos, implementação de melhorias no sistema e atualizações de software para aumentar a estabilidade e confiabilidade do sistema.|
+|---------------------|---------------------------------------------------|
+| Requisitos Não-Funcionais  |                                                   |
+|   |  O sistema deve ser capaz de monitorar e processar transações em tempo real com latência mínima.           |
+|   |      As notificações e alertas devem ser entregues de forma rápida e confiável ao trader.                                             |
+|   |            A segurança dos dados e transações monitoradas deve ser mantida em alto nível, com medidas adequadas de criptografia e controle de acesso.                                       |
+
