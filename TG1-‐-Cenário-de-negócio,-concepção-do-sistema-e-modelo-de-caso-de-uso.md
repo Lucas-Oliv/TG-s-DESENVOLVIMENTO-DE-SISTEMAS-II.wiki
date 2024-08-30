@@ -103,3 +103,6 @@ Implementação de criptografia e controle de acesso robustos para proteger os d
 |   |      As notificações e alertas devem ser entregues de forma rápida e confiável ao trader.                                             |
 |   |            A segurança dos dados e transações monitoradas deve ser mantida em alto nível, com medidas adequadas de criptografia e controle de acesso.                                       |
 
+
+![diagrama_caso_de_uso](https://github.com/user-attachments/assets/c116d8b7-c130-4832-9db2-3313b9911e7b)
+
