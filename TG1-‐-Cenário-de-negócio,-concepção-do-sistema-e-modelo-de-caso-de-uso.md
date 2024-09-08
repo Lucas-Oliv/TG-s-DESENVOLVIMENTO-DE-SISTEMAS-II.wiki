@@ -111,6 +111,36 @@ Objetivo: Garantir a integridade, segurança e conformidade das transações rea
 
 Objetivo: Verificar se as transações e operações realizadas no sistema estão em conformidade com as regulamentações locais e internacionais. O gerente de compliance quer garantir que todas as atividades estão de acordo com as normas legais e que a empresa não está sujeita a penalidades regulatórias.
 
+# Casos de Uso Resumidos
+
+### Monitorar Transações em Tempo Real:
+
+O Trader de Criptomoedas visualiza suas transações em tempo real, configurando alertas e notificações para identificar atividades suspeitas ou transações de grande valor. Ele recebe alertas quando suas condições pré-configuradas são atendidas.
+
+### Analisar Transações de Criptomoedas:
+
+O Investidor Institucional pode visualizar e analisar o histórico de transações, incluindo volume, remetentes, e destinatários, para tomar decisões de investimento estratégicas.
+
+### Gerar Relatórios Personalizados:
+
+O Investidor Institucional gera relatórios detalhados com base nas suas necessidades específicas, como quantidade de transações ou volume por carteira, facilitando auditorias ou análise interna.
+
+### Auditar Transações e Relatórios:
+
+O Profissional de Segurança Cibernética audita todas as transações realizadas no sistema, verifica logs e garante que o fluxo de operações está em conformidade com os padrões de segurança.
+
+### Verificar Conformidade com Regulamentações:
+
+O Gerente de Compliance revisa as transações e relatórios para garantir que estejam de acordo com as regulamentações financeiras vigentes. Ele recebe alertas automáticos caso alguma transação esteja fora dos padrões exigidos.
+
+### Identificar Padrões de Comportamento:
+
+O Trader de Criptomoedas ou Profissional de Segurança Cibernética usa o sistema para identificar padrões suspeitos nas transações, como mudanças de comportamento de carteiras ou movimentações atípicas.
+
+### Analisar Tendências de Mercado:
+
+O Trader de Criptomoedas ou Investidor Institucional pode visualizar tendências de mercado baseadas em transações globais de criptomoedas, como mudanças de preço ou volume de negociação de ativos específicos.
+
 # Descrição dos Casos de Uso
 
 # Caso de Uso 1: Monitorar Transações em Tempo Real
