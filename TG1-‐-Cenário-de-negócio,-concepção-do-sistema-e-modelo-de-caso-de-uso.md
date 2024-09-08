@@ -167,4 +167,4 @@ Este caso de uso permite que administradores configurem os níveis de segurança
 5. O sistema aplica as configurações.
 
 # Diagrama de Casos de Uso
-![image](https://github.com/user-attachments/assets/897e0400-eed9-4203-b33c-e2f640dc553e)
+![image](https://github.com/user-attachments/assets/9f2ad4ee-8320-4ba0-8630-d57dc0a56925)
