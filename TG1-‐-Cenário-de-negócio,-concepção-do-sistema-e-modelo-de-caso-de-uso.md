@@ -97,6 +97,20 @@ As funcionalidades de monitoramento, alertas e geração de relatórios devem se
 
 Todas as transações e eventos críticos no sistema devem ser auditáveis, com trilhas de auditoria claras e detalhadas, para garantir a rastreabilidade e possibilitar revisões por parte de reguladores e administradores.
 
+## Objetivos de Cada Ator:
+### Trader de Criptomoedas:
+
+Objetivo: Monitorar e gerenciar suas transações em tempo real, identificar oportunidades de mercado e garantir que suas operações estejam seguras e conformes. O trader quer uma resposta rápida a eventos de mercado e precisa de alertas em tempo real para reagir de forma eficiente a mudanças, como transações suspeitas ou oportunidades de investimento.
+### Investidor Institucional:
+
+Objetivo: Analisar e gerenciar grandes volumes de transações de criptomoedas, avaliar o desempenho de carteiras e gerar relatórios personalizados para facilitar a tomada de decisões informadas. O investidor busca maximizar os retornos sobre os investimentos e garantir a conformidade com as políticas institucionais.
+### Profissional de Segurança Cibernética:
+
+Objetivo: Garantir a integridade, segurança e conformidade das transações realizadas no sistema. O profissional de segurança monitora atividades suspeitas, audita transações e identifica vulnerabilidades de segurança para proteger o sistema contra fraudes e ataques cibernéticos.
+### Gerente de Compliance:
+
+Objetivo: Verificar se as transações e operações realizadas no sistema estão em conformidade com as regulamentações locais e internacionais. O gerente de compliance quer garantir que todas as atividades estão de acordo com as normas legais e que a empresa não está sujeita a penalidades regulatórias.
+
 # Descrição dos Casos de Uso
 
 # Caso de Uso 1: Monitorar Transações em Tempo Real
