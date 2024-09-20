@@ -37,3 +37,44 @@ Logs de Auditoria Mais Detalhados: A entidade Log de Auditoria foi refinada para
 # Prototipação
 
 ![image](https://github.com/user-attachments/assets/31518e4d-28a8-4c66-b921-44a732fb321a)
+
+## Descrições das telas
+
+### 1. Home (Tela Inicial)
+* Objetivo: Permitir que os usuários façam login ou se inscrevam para acessar o sistema.
+* Elementos principais:
+* Opções de Login: Três botões com diferentes métodos de autenticação:
+1. Continuar com ID.
+2. Continuar com WeChat.
+3. Continuar com Google.
+
+### 2. Sign In Screen (Tela de Login)
+* Objetivo: Autenticar o usuário com um login tradicional via e-mail e senha.
+* Elementos principais:
+* Campos de Entrada:
+1. E-mail/ID do usuário.
+2. Senha.
+* Botão de Login: Permite que o usuário envie as credenciais para acessar o sistema.
+
+### 3. Sign Up Screen (Tela de Cadastro)
+* Objetivo: Permitir que novos usuários criem uma conta.
+* Elementos principais:
+* Campos de Cadastro:
+1. Nome.
+1. Sobrenome.
+1. E-mail.
+1. Senha.
+1. Confirmar senha.
+* Botão de Cadastro: Cria uma nova conta após o preenchimento dos dados.
+
+### 4. Home (Tela Principal)
+* Objetivo: Apresentar uma visão geral das principais funcionalidades e do saldo do usuário.
+* Elementos principais:
+1. Barra de Pesquisa: Para buscar tokens e moedas.
+1. Saldo Local: Mostra o saldo do usuário.
+1. Abas de Navegação: Permite alternar entre:
+1. Todos os tokens.
+1. Meus tokens.
+1. Lista de Desejos.
+* Exemplo.
+* Lista de Tokens: Mostra os tokens com seus respectivos valores e mudanças percentuais.
