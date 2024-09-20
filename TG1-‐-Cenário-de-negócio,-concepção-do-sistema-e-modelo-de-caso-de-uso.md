@@ -130,20 +130,26 @@ O Gerente de Compliance revisa as transações realizadas no sistema e garante q
 
 # Fluxos Alternativos e de Exceção:
 
-### Caso de Uso 1: Monitorar Transações em Tempo Real
+1. ### Caso de Uso: Monitorar Transações em Tempo Real
 
-* Fluxo Alternativo: Se o usuário não estiver autenticado, o sistema redireciona para a página de login.
-* Exceção: Se o sistema não conseguir acessar os dados de transações devido a uma falha de comunicação com a API de criptomoedas, uma mensagem de erro será exibida e o usuário será notificado.
+* Fluxo Alternativo: Se o Trader de Criptomoedas não estiver autenticado, o sistema redireciona-o para a página de login.
+* Exceção: Em caso de falha de comunicação com a API de criptomoedas, uma mensagem de erro é exibida e o usuário é notificado para tentar novamente mais tarde.
+2. ### Caso de Uso: Auditar Transações e Gerar Relatórios
 
-### Caso de Uso 2: Auditar Transações e Gerar Relatórios
+* Fluxo Alternativo: Se o Profissional de Segurança Cibernética não tiver as permissões necessárias para acessar certos logs de transações, o sistema exibirá apenas os dados autorizados.
+* Exceção: Se ocorrer uma falha ao gerar o relatório, o sistema exibe uma notificação ao usuário e tenta gerar o relatório novamente após a correção do erro.
+3. ### Caso de Uso: Configurar Controle de Acesso e Segurança
 
-* Fluxo Alternativo: Se o usuário não tiver permissão para acessar certas transações, o sistema exibirá apenas os dados autorizados.
-* Exceção: Se ocorrer uma falha no sistema ao gerar o relatório, o usuário será notificado e o relatório será tentado novamente após a correção.
+* Fluxo Alternativo: Se o Administrador inserir configurações de segurança inválidas, o sistema emitirá um alerta e solicitará que ele corrija as configurações antes de aplicá-las.
+* Exceção: Se houver uma falha no salvamento das configurações de segurança, o sistema notificará o Administrador para que repita o processo.
+4. ### Caso de Uso: Analisar Tendências de Mercado
 
-### Caso de Uso 3: Configuração de Segurança e Controle de Acesso
+* Fluxo Alternativo: Se o Investidor Institucional não puder acessar os dados históricos devido a problemas de comunicação, o sistema notificará o investidor e sugerirá uma nova tentativa mais tarde.
+* Exceção: Se o sistema falhar ao gerar as análises de tendência, uma mensagem de erro será exibida e o investidor será notificado sobre o problema.
+5. ### Caso de Uso: Verificar Conformidade com Regulamentações
 
-* Fluxo Alternativo: Se o administrador definir configurações inválidas, o sistema emitirá um alerta e solicitará correções antes de aplicar as políticas.
-* Exceção: Se houver uma falha no salvamento das configurações, o sistema notificará o administrador para repetir o processo após resolver o erro.
+* Fluxo Alternativo: Se o Gerente de Compliance tentar verificar transações que não estão sob sua jurisdição, o sistema exibe uma mensagem de acesso negado.
+* Exceção: Se o sistema não puder validar uma transação devido a uma falha no banco de dados de regulamentações, ele notificará o Gerente e sugerirá uma nova tentativa após a correção do erro.
 
 # Descrição dos Casos de Uso
 
