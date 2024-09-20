@@ -1,6 +1,7 @@
 # Modelo de Domínio
 
-![image](https://github.com/user-attachments/assets/b3552020-d100-4587-9fa9-f9809b9524a5)
+![image](https://github.com/user-attachments/assets/7c3fc964-ac83-42ff-a084-afb3bd1c2910)
+
 ### Descrição da Modelagem de Domínio
 
 1. Padrões de Análise
