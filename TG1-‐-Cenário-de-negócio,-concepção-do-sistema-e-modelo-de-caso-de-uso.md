@@ -113,14 +113,20 @@ Objetivo: Verificar se as transações e operações realizadas no sistema estã
 
 # Casos de Uso Resumidos
 
-### Caso de Uso 1: Monitorar Transações em Tempo Real
-O Trader de Criptomoedas acessa o painel de controle para monitorar suas transações em tempo real e configurar alertas automáticos para atividades suspeitas ou de grande valor.
+### 1. Monitorar Transações em Tempo Real:
+O Trader de Criptomoedas acessa o painel do sistema, onde pode monitorar suas transações em tempo real e configurar alertas para atividades específicas (como transações de grande valor ou suspeitas).
 
-### Caso de Uso 2: Auditar Transações e Gerar Relatórios
-O Profissional de Segurança Cibernética acessa os logs de transações, define critérios para auditoria, e gera relatórios personalizados para análise e conformidade.
+### 2. Auditar Transações e Gerar Relatórios:
+O Profissional de Segurança Cibernética analisa os logs de transações, definindo critérios de auditoria e gerando relatórios detalhados com base nas transações selecionadas.
 
-### Caso de Uso 3: Configuração de Segurança e Controle de Acesso
-O Administrador do Sistema configura os níveis de segurança e define políticas de controle de acesso e criptografia, garantindo que os dados sejam protegidos adequadamente.
+### 3. Configurar Controle de Acesso e Segurança:
+O Administrador configura níveis de acesso e segurança para proteger os dados transacionais e garantir que somente usuários autorizados possam acessá-los.
+
+### 4. Analisar Tendências de Mercado:
+O Investidor Institucional usa o sistema para acessar análises de tendências do mercado de criptomoedas, identificando oportunidades de investimento com base em dados históricos e padrões de comportamento.
+
+### 5. Verificar Conformidade com Regulamentações:
+O Gerente de Compliance revisa as transações realizadas no sistema e garante que elas estejam em conformidade com as normas financeiras e regulatórias.
 
 # Fluxos Alternativos e de Exceção:
 
