@@ -77,4 +77,25 @@ Logs de Auditoria Mais Detalhados: A entidade Log de Auditoria foi refinada para
 1. Meus tokens.
 1. Lista de Desejos.
 * Exemplo.
-* Lista de Tokens: Mostra os tokens com seus respectivos valores e mudanças percentuais.
+- Lista de Tokens: Mostra os tokens com seus respectivos valores e mudanças percentuais.
+
+### 5. Search (Tela de Pesquisa)
+* Objetivo: Permitir que o usuário busque por tokens específicos.
+* Elementos principais:
+1. Campo de Pesquisa: Onde o usuário pode inserir o nome do token.
+1. Resultados da Pesquisa: Mostra uma lista dos tokens que correspondem à pesquisa com suas respectivas informações, como nome e ícone de favoritar.
+### 6. Settings (Tela de Configurações)
+* Objetivo: Fornecer acesso às configurações da conta e do aplicativo.
+* Elementos principais:
+* Opções:
+1. Aviso.
+1. Ajuda.
+1. Introdução.
+1. Segurança e Privacidade.
+1. Tema.
+1. Logout.
+### 7. History (Tela de Histórico)
+* Objetivo: Exibir o histórico de transações e atividades do usuário.
+* Elementos principais:
+1. Lista de Transações: Mostra as transações anteriores com seus detalhes, como valor e status.
+1. Navegação: Acesso fácil para alternar entre a carteira, mercado, histórico e configurações.
