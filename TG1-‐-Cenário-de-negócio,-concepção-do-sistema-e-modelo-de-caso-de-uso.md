@@ -113,33 +113,31 @@ Objetivo: Verificar se as transações e operações realizadas no sistema estã
 
 # Casos de Uso Resumidos
 
-### Monitorar Transações em Tempo Real:
+### Caso de Uso 1: Monitorar Transações em Tempo Real
+O Trader de Criptomoedas acessa o painel de controle para monitorar suas transações em tempo real e configurar alertas automáticos para atividades suspeitas ou de grande valor.
 
-O Trader de Criptomoedas visualiza suas transações em tempo real, configurando alertas e notificações para identificar atividades suspeitas ou transações de grande valor. Ele recebe alertas quando suas condições pré-configuradas são atendidas.
+### Caso de Uso 2: Auditar Transações e Gerar Relatórios
+O Profissional de Segurança Cibernética acessa os logs de transações, define critérios para auditoria, e gera relatórios personalizados para análise e conformidade.
 
-### Analisar Transações de Criptomoedas:
+### Caso de Uso 3: Configuração de Segurança e Controle de Acesso
+O Administrador do Sistema configura os níveis de segurança e define políticas de controle de acesso e criptografia, garantindo que os dados sejam protegidos adequadamente.
 
-O Investidor Institucional pode visualizar e analisar o histórico de transações, incluindo volume, remetentes, e destinatários, para tomar decisões de investimento estratégicas.
+# Fluxos Alternativos e de Exceção:
 
-### Gerar Relatórios Personalizados:
+### Caso de Uso 1: Monitorar Transações em Tempo Real
 
-O Investidor Institucional gera relatórios detalhados com base nas suas necessidades específicas, como quantidade de transações ou volume por carteira, facilitando auditorias ou análise interna.
+* Fluxo Alternativo: Se o usuário não estiver autenticado, o sistema redireciona para a página de login.
+* Exceção: Se o sistema não conseguir acessar os dados de transações devido a uma falha de comunicação com a API de criptomoedas, uma mensagem de erro será exibida e o usuário será notificado.
 
-### Auditar Transações e Relatórios:
+### Caso de Uso 2: Auditar Transações e Gerar Relatórios
 
-O Profissional de Segurança Cibernética audita todas as transações realizadas no sistema, verifica logs e garante que o fluxo de operações está em conformidade com os padrões de segurança.
+* Fluxo Alternativo: Se o usuário não tiver permissão para acessar certas transações, o sistema exibirá apenas os dados autorizados.
+* Exceção: Se ocorrer uma falha no sistema ao gerar o relatório, o usuário será notificado e o relatório será tentado novamente após a correção.
 
-### Verificar Conformidade com Regulamentações:
+### Caso de Uso 3: Configuração de Segurança e Controle de Acesso
 
-O Gerente de Compliance revisa as transações e relatórios para garantir que estejam de acordo com as regulamentações financeiras vigentes. Ele recebe alertas automáticos caso alguma transação esteja fora dos padrões exigidos.
-
-### Identificar Padrões de Comportamento:
-
-O Trader de Criptomoedas ou Profissional de Segurança Cibernética usa o sistema para identificar padrões suspeitos nas transações, como mudanças de comportamento de carteiras ou movimentações atípicas.
-
-### Analisar Tendências de Mercado:
-
-O Trader de Criptomoedas ou Investidor Institucional pode visualizar tendências de mercado baseadas em transações globais de criptomoedas, como mudanças de preço ou volume de negociação de ativos específicos.
+* Fluxo Alternativo: Se o administrador definir configurações inválidas, o sistema emitirá um alerta e solicitará correções antes de aplicar as políticas.
+* Exceção: Se houver uma falha no salvamento das configurações, o sistema notificará o administrador para repetir o processo após resolver o erro.
 
 # Descrição dos Casos de Uso
 
