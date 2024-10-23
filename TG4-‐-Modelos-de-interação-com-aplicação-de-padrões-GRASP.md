@@ -1,4 +1,4 @@
-**#  Diagrama de sequência**
+# **Diagrama de sequência**
 
 ![image](https://github.com/user-attachments/assets/6267a0e1-3882-461d-9451-e115f99642db)
 (Image A)
@@ -6,7 +6,7 @@
 ![image](https://github.com/user-attachments/assets/c4be368a-ba81-44c6-8d5d-9e22e70217c1)
 (Image B)
 
-**# GRASP**
+# **GRASP**
 
 **1. Controller:**
 O objeto TransactionMonitor age como o Controller, recebendo requisições do UI e coordenando o fluxo entre a interface de usuário e os serviços externos, como a CryptoAPI. Ele tem a responsabilidade de lidar com as requisições dos traders e de monitorar as transações em tempo real.
