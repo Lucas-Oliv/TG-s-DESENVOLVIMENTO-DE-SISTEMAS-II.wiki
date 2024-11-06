@@ -1,10 +1,6 @@
 # **Diagrama de sequência**
 
-![image](https://github.com/user-attachments/assets/6267a0e1-3882-461d-9451-e115f99642db)
-(Image A)
-
-![image](https://github.com/user-attachments/assets/26b46f6f-3ba1-4ff4-9bc4-d9718be34b0e)
-//Image A com algumas alterações que eu lembrei
+![image](https://github.com/user-attachments/assets/75237f6d-bd93-46bc-9d5d-7399b4a2255c)
 
 # **GRASP**
 
