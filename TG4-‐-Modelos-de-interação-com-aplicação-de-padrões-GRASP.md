@@ -1,26 +1,30 @@
 # **Diagrama de sequência**
 
-![image](https://github.com/user-attachments/assets/75237f6d-bd93-46bc-9d5d-7399b4a2255c)
+![image](https://github.com/user-attachments/assets/a918a9b2-6166-446d-9853-52dc8713868b)
 
 # **GRASP**
 
 **1. Controller:**
-O objeto TransactionMonitor age como o Controller, recebendo requisições do UI e coordenando o fluxo entre a interface de usuário e os serviços externos, como a CryptoAPI. Ele tem a responsabilidade de lidar com as requisições dos traders e de monitorar as transações em tempo real.
+O Control1 é responsável por coordenar as interações entre a interface de usuário (UI), Monitoramento de Transacao, e DAO. Ele é o ponto central que recebe as solicitações do usuário e controla o fluxo de mensagens, delegando tarefas para os objetos especializados.
 * **J. Controller:**
-O TransactionMonitor recebe todas as interações do UI, atuando como intermediário. Este padrão foi escolhido para manter a interface de usuário desacoplada da lógica do sistema e evitar que o código da UI dependa diretamente das APIs externas, mantendo o sistema mais modular e fácil de manter.
+Este padrão é utilizado para centralizar a lógica de coordenação em um único controlador (Control1), o que promove uma separação clara entre a interface e a lógica de negócio. Dessa forma, o controlador gerencia as operações de alto nível, facilitando a manutenção e permitindo que a interface permaneça focada em exibir informações e receber interações do usuário, sem conter lógica de negócio.
 
-**2. Information Expert:**
-O TransactionMonitor é também o Information Expert por ser responsável por coletar, processar e organizar as transações recebidas da CryptoAPI. Ele possui o conhecimento necessário para analisar os dados e gerar as informações para o usuário.
-* **J. Information Expert:** Como o TransactionMonitor já lida diretamente com os dados das transações e suas regras de monitoramento, ele é o lugar ideal para processar e analisar essas informações, pois tem acesso completo a todas as informações relevantes.
+**2. Especialista na Informação:**
+Monitoramento de Transacao e DAO são especialistas em seus respectivos dados e operações. Monitoramento de Transacao possui o conhecimento necessário para monitorar transações e detectar atividades suspeitas, enquanto DAO é especializado em lidar com a conexão ao banco de dados e recuperação de dados via ApiCrypto.
+* **J. Especialista na Informação:** 
+Este padrão distribui responsabilidades para as classes que possuem as informações necessárias para realizá-las. Isso mantém o encapsulamento e a coesão dos objetos, pois eles podem operar de maneira autossuficiente sem depender excessivamente de informações de outras classes. Monitoramento de Transacao pode processar transações sem precisar conhecer detalhes da conexão, e DAO manipula as operações de banco de dados diretamente.
 
-**3. Creator:**
-O TransactionMonitor cria instâncias ou ativa serviços no CryptoAPI para obter os dados das transações. Ele segue o padrão Creator, pois possui as informações necessárias para fazer isso.
-* **J. Creator:** O TransactionMonitor é quem interage com a CryptoAPI, logo ele também deve criar e gerenciar as requisições para esta API, mantendo a responsabilidade de intermediar a comunicação.
+**3. Criador:**
+Monitoramento de Transacao é responsável por instanciar o DAO quando precisa de dados de transações para configurar alertas ou monitorar dados de atividades.
+* **J. Criador:** 
+O Criador é utilizado aqui porque Monitoramento de Transacao depende diretamente de DAO para realizar suas operações. Este padrão sugere que uma classe deve ser responsável por criar outra classe quando ela "possui" ou "utiliza fortemente" aquela classe. Como Monitoramento de Transacao precisa do DAO para obter dados do banco, ele se torna o criador natural desse objeto, simplificando o fluxo e tornando a dependência mais clara.
 
-**4. High Cohesion:**
-Cada componente tem uma única responsabilidade clara. O UI é responsável por interagir com o usuário e exibir dados; o TransactionMonitor é responsável por processar e monitorar as transações; e o CryptoAPI é o serviço que fornece as transações em tempo real. Isso mantém cada componente focado e com alta coesão.
-* **J. High Cohesion:** Utilizado para manter o sistema facilmente escalável e modular. Cada componente tem uma responsabilidade bem definida e há uma clara separação de preocupações entre a interface de usuário, o monitor de transações e o serviço externo.
+**4. Alta Coesão:**
+Cada objeto (Control1, Monitoramento de Transacao, DAO) mantém um conjunto claro e focado de responsabilidades. Control1 coordena, Monitoramento de Transacao lida com a lógica de negócio relacionada ao monitoramento, e DAO trata exclusivamente da interação com o banco de dados.
+* **J. Alta Coesão:** 
+A alta coesão é importante para que cada objeto seja independente e focado em suas funções principais. Isso facilita o entendimento, teste e modificação do sistema. No design, cada classe realiza apenas as tarefas relevantes ao seu papel, tornando o sistema mais robusto e fácil de manter, pois cada componente pode evoluir sem impactar diretamente os outros.
 
-**5. Low Coupling:**
-O sistema foi projetado com baixo acoplamento. O TransactionMonitor interage com a CryptoAPI, mas não depende de detalhes específicos da implementação do serviço de API. Ele só consome os dados. Isso facilita futuras trocas ou atualizações na API sem alterar a lógica interna do monitoramento.
-* **J. Low Coupling:** Utilizado para manter o sistema facilmente escalável e modular. Cada componente tem uma responsabilidade bem definida e há uma clara separação de preocupações entre a interface de usuário, o monitor de transações e o serviço externo.
+**5. Baixo Acoplamento:**
+O diagrama mantém cada componente com responsabilidades específicas e interações mínimas necessárias. Control1, Monitoramento de Transacao, e DAO não dependem diretamente uns dos outros para detalhes internos, e DAO interage com ApiCrypto apenas para recuperar e enviar dados.
+* **J. Baixo Acoplamento:** 
+O baixo acoplamento é essencial para reduzir as dependências entre módulos, facilitando a modificação e a substituição de componentes do sistema de maneira isolada. Por exemplo, se DAO precisar mudar a implementação para um novo banco de dados, essa mudança terá pouco impacto nos outros componentes, pois cada um deles tem um papel independente bem definido.
