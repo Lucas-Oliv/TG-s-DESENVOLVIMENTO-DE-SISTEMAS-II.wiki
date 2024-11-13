@@ -1,5 +1,7 @@
 # Diagrama de componentes
 
+![image](https://github.com/user-attachments/assets/a724ec37-7c98-4d02-94e8-973de7961ee9)
+
 # Motivo de um componente estar conectado a outro
 
 1. Frontend -o- BackendAPI: O Frontend (interface do usuário) se comunica com o BackendAPI para realizar operações no sistema, como exibir dados, configurar alertas e acessar funcionalidades de monitoramento e análise de transações.
